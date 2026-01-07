@@ -1,0 +1,1 @@
+/***@author Mikael Laine*/interface QuickSortable{ /** *get the desired value for sorting the vector *@return the sort value */ int getSortValue();}
